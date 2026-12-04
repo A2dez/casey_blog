@@ -39,7 +39,7 @@ However, a new law (The Control of Manufacturers Acts 1932-4) introduced by Fian
 [^index-5]: Colbert, John Patrick \| Dictionary of Irish Biography
 
 | Address | Name | Portlaw | Dickens Leather |
-|------------------|------------------|------------------|------------------|
+|----|----|----|----|
 | Dublin | Kennedy O'Brien | Director & General Manager | Chairman & Director |
 | England | HG Barlow | Managing Director | \- |
 | Northampton | Reginald Dickens | (present at opening) | Managing Director |

@@ -169,7 +169,7 @@ Dungarvan
 **Tanning Industry growth in Free State**
 
 | Col1 | Col2 | Col3 | Col4 | Col5 | Col6 |
-|------------|------------|------------|------------|------------|------------|
+|----|----|----|----|----|----|
 | Portlaw | 1935 | sole leather |  | River in |  |
 | New Ross | 1935 |  | subsidiary |  |  |
 | Dungarvan | 1936 | side & upper |  |  |  |
@@ -246,7 +246,7 @@ Issues
 -   banks refused to extend sufficient credit to tide tanneries over the crisis
 
 | Col1    | no tanneries |              | type of hids | shoe quantities | Col6 | Col7 | Col8 |
-|---------|---------|---------|---------|---------|---------|---------|---------|
+|---------|--------------|--------------|--------------|-----------------|------|------|------|
 |         |              |              |              |                 |      |      |      |
 | 1900/02 | 18           |              |              |                 |      |      |      |
 | 1923    | 5            | Limerick 200 |              |                 |      |      |      |
@@ -286,7 +286,7 @@ Industry non-existent
 -   Imported Footwear: from 263k dozen pairs to 17k
 
 | Col1 | Col2 | Col3 | Col4 | Col5 | Col6 |
-|------------|------------|------------|------------|------------|------------|
+|----|----|----|----|----|----|
 | Portlaw | 1935 | sole leather |  | River in |  |
 | New Ross | 1935 |  | subsidiary |  |  |
 | Dungarvan | 1936 | side & upper |  |  |  |
